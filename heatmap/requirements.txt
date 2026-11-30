@@ -1,0 +1,6 @@
+icalendar>=5.0.13
+recurring-ical-events>=2.1.0
+matplotlib>=3.8.0
+numpy>=1.26.0
+backports.zoneinfo; python_version < "3.9"
+

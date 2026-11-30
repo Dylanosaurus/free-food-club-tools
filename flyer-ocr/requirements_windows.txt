@@ -1,0 +1,15 @@
+# Windows OCR Image Reader Requirements
+# Note: These programs work on Windows and use built-in Windows OCR capabilities
+
+# Core dependencies (minimal)
+Pillow>=9.0.0
+
+# Optional: For better image processing
+numpy>=1.21.0
+opencv-python>=4.5.0
+
+# Installation notes:
+# 1. For windows_photos_ocr.py: Uses Windows built-in OCR (Windows 10/11)
+# 2. For windows_ocr_reader.py: Uses Windows.Media.Ocr API
+# 3. Optional: Install tesseract for fallback OCR: choco install tesseract
+# 4. Windows OCR requires Windows 10 version 1903 or later
